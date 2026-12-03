@@ -25,7 +25,8 @@ These tools work together to open an allow-list file, convert the data into a di
 * Appended `.read()` to `file` to output the file contents as a string and stored it in the variable `ip_addresses`.
 * Used `print()` on `ip_addresses` to verify the file contents were read properly.
 
-<img width="1099" height="485" alt="image" src="https://github.com/user-attachments/assets/a3ea2c21-7fed-44f1-bd03-c8273639621b" />
+<img width="555" height="463" alt="image" src="https://github.com/user-attachments/assets/9c70e89f-d4c3-464c-8416-606af16a49b9" />
+
 
 
 ### 3. Convert the String Into a List
