@@ -5,6 +5,13 @@
 ## Overview
 Evaluated whether **Botium Toys** currently has key administrative, technical, and physical controls in place, and assessed adherence to best practices across **PCI DSS**, **GDPR**, and **SOC Type 1 / SOC Type 2**.
 
+## Scenario & Objective
+In this coursework case study, **Botium Toys** is a growing toy retailer operating physical facilities (main offices, storefront, and warehouse) alongside online sales that serve international customers, including individuals in the European Union. 
+
+Acting in the role of a security analyst, I reviewed the company's existing security posture to:
+* Assess which administrative, technical, and physical controls were already in place versus missing.
+* Evaluate alignment with key compliance standards (**PCI DSS**, **GDPR**, and **SOC Type 1 / SOC Type 2**).
+* Summarize control gaps and recommend prioritized safeguards to protect customer financial data and sensitive personal information (PII/SPII).
 ---
 
 ## 1. Controls Assessment Checklist
