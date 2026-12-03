@@ -35,24 +35,28 @@ These tools work together to open an allow-list file, convert the data into a di
 ### 3. Convert the String Into a List
 * Reassigned `ip_addresses` into a list format by appending `.split()` to `ip_addresses`, outputting all IP addresses as individual list elements.
 
-![Screenshot of splitting string into a list](images/03-split-list.png)
+<img width="701" height="445" alt="image" src="https://github.com/user-attachments/assets/37ae3260-d41c-4e6a-9ecc-dc91dae2ea51" />
+
 
 ### 4. Iterate Through the Allow List
 * Used a `for` loop (`for element in ip_addresses:`) to iterate through each IP address in `ip_addresses` and check it against `remove_list`.
 
-![Screenshot of for loop iterating through ip_addresses](images/04-iterate-list.png)
+<img width="696" height="736" alt="image" src="https://github.com/user-attachments/assets/ff03b512-42d1-46c8-9eb7-b27d46f3acd3" />
+
 
 ### 5. Remove IP Addresses That Are on the Remove List
 * Applied an `if` conditional to check whether each `element` is in `remove_list`.
 * Used `ip_addresses.remove(element)` to remove any unauthorized IP addresses from the list (applicable because there are no duplicate entries in `ip_addresses`).
 
-![Screenshot of conditional check and .remove() method](images/05-remove-ips.png)
+<img width="696" height="650" alt="image" src="https://github.com/user-attachments/assets/b6d5d07a-36d5-4cdd-9fb6-f33c464ddda0" />
+
 
 ### 6. Update the File With the Revised List of IP Addresses
 * Used a second `with` statement and `open()` function on `import_file`, changing the second parameter from `"r"` to `"w"` (write mode) to overwrite the outdated file.
 * Appended `.write()` to `file` to write the revised `ip_addresses` data back into `"allow_list.txt"`.
 
-![Screenshot of writing updated IP addresses back to the file](images/06-write-file.png)
+<img width="705" height="721" alt="image" src="https://github.com/user-attachments/assets/88b7ee42-bb15-4681-937d-1230cd41b443" />
+
 
 ---
 
