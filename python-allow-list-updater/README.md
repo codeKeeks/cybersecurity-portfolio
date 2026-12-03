@@ -18,14 +18,16 @@ These tools work together to open an allow-list file, convert the data into a di
 * Assigned `"allow_list.txt"` to the variable `import_file`.
 * Used a `with` statement to manage the file safely, passing `import_file` as the first parameter and `"r"` (read mode) as the second parameter inside the `open()` function.
 
-<img width="1116" height="420" alt="image" src="https://github.com/user-attachments/assets/6de9ad2e-6bfd-4e19-a276-2bb360d3ae4a" />
+<img width="547" height="197" alt="image" src="https://github.com/user-attachments/assets/1a48491e-67ef-4418-98f1-88834b47bd79" />
+
 
 
 ### 2. Read the File Contents
 * Appended `.read()` to `file` to output the file contents as a string and stored it in the variable `ip_addresses`.
 * Used `print()` on `ip_addresses` to verify the file contents were read properly.
 
-<img width="555" height="463" alt="image" src="https://github.com/user-attachments/assets/9c70e89f-d4c3-464c-8416-606af16a49b9" />
+<img width="555" height="464" alt="image" src="https://github.com/user-attachments/assets/dca5c1df-2acd-4eeb-94ef-906aacd30510" />
+
 
 
 
