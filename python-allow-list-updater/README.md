@@ -18,7 +18,8 @@ These tools work together to open an allow-list file, convert the data into a di
 * Assigned `"allow_list.txt"` to the variable `import_file`.
 * Used a `with` statement to manage the file safely, passing `import_file` as the first parameter and `"r"` (read mode) as the second parameter inside the `open()` function.
 
-<img width="547" height="197" alt="image" src="https://github.com/user-attachments/assets/1a48491e-67ef-4418-98f1-88834b47bd79" />
+<img width="685" height="261" alt="image" src="https://github.com/user-attachments/assets/8e22b2bf-f80e-4bc0-81be-8cbac810555b" />
+
 
 
 
