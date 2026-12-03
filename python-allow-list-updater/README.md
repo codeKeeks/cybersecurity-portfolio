@@ -1,0 +1,57 @@
+# Algorithm for File Updates in Python
+
+> **Note:** Completed as a cybersecurity coursework portfolio activity focused on automating access-control allow-list updates in Python.
+
+## Project Description
+Creating an algorithm for file updates within Python is a multi-step process utilizing multiple keywords, functions, and methods:
+* **Keywords & Loops:** `with`, `for`, `if`
+* **Functions:** `open()`, `print()`
+* **Methods:** `.read()`, `.split()`, `.remove()`, `.write()`
+
+These tools work together to open an allow-list file, convert the data into a digestible list format, remove unauthorized IP addresses, and overwrite the file with the updated content.
+
+---
+
+## Step-by-Step Walkthrough
+
+### 1. Open the File That Contains the Allow List
+* Assigned `"allow_list.txt"` to the variable `import_file`.
+* Used a `with` statement to manage the file safely, passing `import_file` as the first parameter and `"r"` (read mode) as the second parameter inside the `open()` function.
+
+![Screenshot of opening allow_list.txt in read mode](images/01-open-file.png)
+
+### 2. Read the File Contents
+* Appended `.read()` to `file` to output the file contents as a string and stored it in the variable `ip_addresses`.
+* Used `print()` on `ip_addresses` to verify the file contents were read properly.
+
+![Screenshot of reading and printing file contents](images/02-read-file.png)
+
+### 3. Convert the String Into a List
+* Reassigned `ip_addresses` into a list format by appending `.split()` to `ip_addresses`, outputting all IP addresses as individual list elements.
+
+![Screenshot of splitting string into a list](images/03-split-list.png)
+
+### 4. Iterate Through the Allow List
+* Used a `for` loop (`for element in ip_addresses:`) to iterate through each IP address in `ip_addresses` and check it against `remove_list`.
+
+![Screenshot of for loop iterating through ip_addresses](images/04-iterate-list.png)
+
+### 5. Remove IP Addresses That Are on the Remove List
+* Applied an `if` conditional to check whether each `element` is in `remove_list`.
+* Used `ip_addresses.remove(element)` to remove any unauthorized IP addresses from the list (applicable because there are no duplicate entries in `ip_addresses`).
+
+![Screenshot of conditional check and .remove() method](images/05-remove-ips.png)
+
+### 6. Update the File With the Revised List of IP Addresses
+* Used a second `with` statement and `open()` function on `import_file`, changing the second parameter from `"r"` to `"w"` (write mode) to overwrite the outdated file.
+* Appended `.write()` to `file` to write the revised `ip_addresses` data back into `"allow_list.txt"`.
+
+![Screenshot of writing updated IP addresses back to the file](images/06-write-file.png)
+
+---
+
+## Summary
+To update an access allow list in Python, the file must be opened, read, parsed into a list, modified, and rewritten:
+1. Opened `import_file` using `open()` in `"r"` mode and read its string contents with `.read()`.
+2. Parsed the string into a list with `.split()` and used a `for` loop with `.remove()` to strip out unauthorized IP addresses listed in `remove_list`.
+3. Reopened `import_file` in `"w"` mode and used `.write()` to save the updated `ip_addresses` list so unauthorized IP addresses no longer have access.
