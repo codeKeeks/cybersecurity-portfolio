@@ -1,82 +1,66 @@
-# Security Controls & Compliance Gap Analysis (Retail & E-Commerce Audit)
+# Controls and Compliance Checklist (Botium Toys Case Study)
 
-## Executive Summary & Business Scenario
-Conducted an internal security controls and regulatory compliance assessment for a mid-sized retail and e-commerce organization (case study: *Botium Toys*) operating a physical storefront, warehouse, and online payment infrastructure. The objective was to evaluate existing technical, administrative, and physical safeguards against industry standards (**PCI DSS**, **GDPR**, and **SOC 1 / SOC 2**) and deliver prioritized remediation recommendations to leadership.
+> **Note:** Completed as a cybersecurity coursework case study using the *Botium Toys* scenario to evaluate existing security controls and regulatory compliance alignment.
 
-## Frameworks & Core Competencies
-* **Regulatory Frameworks:** PCI DSS, GDPR, SOC Type 1 & Type 2
-* **Security Domains:** Access Control (IAM), Data Protection & Encryption, Business Continuity / Disaster Recovery (BCDR), Physical Security, Vulnerability & Legacy Asset Management
-* **Deliverables:** Control Gap Matrix, Multi-Framework Compliance Audit, Executive Risk Remediation Plan
+## Overview
+Evaluated whether **Botium Toys** currently has key administrative, technical, and physical controls in place, and assessed adherence to best practices across **PCI DSS**, **GDPR**, and **SOC Type 1 / SOC Type 2**.
 
 ---
 
-## 1. Security Controls Assessment
-Evaluated 14 foundational administrative, technical, and physical controls across the organization's storefront, warehouse, and IT infrastructure.
+## 1. Controls Assessment Checklist
+*Question evaluated: Does Botium Toys currently have this control in place?*
 
-| Control | Status | Audit Findings & Risk Impact |
-| :--- | :--- | :--- |
-| **Least Privilege** | ❌ Missing | All employees currently have unrestricted access to customer data, significantly increasing insider threat and breach exposure. |
-| **Separation of Duties** | ❌ Missing | The CEO currently manages both day-to-day operations and payroll, creating fraud and unauthorized access risks. |
-| **Password Policies** | ❌ Missing | Nominal password complexity requirements leave employee endpoints and internal networks vulnerable to credential attacks. |
-| **Password Management System** | ❌ Missing | No centralized password manager is deployed, increasing credential reuse and IT support overhead. |
-| **Encryption** | ❌ Missing | Sensitive customer and financial data is stored and transmitted without encryption, compromising data confidentiality. |
-| **Intrusion Detection System (IDS)** | ❌ Missing | Lack of active network intrusion monitoring limits the IT team's ability to detect unauthorized threat actor activity. |
-| **Data Backups** | ❌ Missing | Critical business and customer data lacks automated backup coverage, threatening operational recovery after an incident. |
-| **Disaster Recovery (DR) Plan** | ❌ Missing | No formal DR plan exists to guide business continuity during a cyberattack or infrastructure outage. |
-| **Legacy System Maintenance** | ⚠️ Partial | Legacy assets are inventoried and monitored ad hoc, but lack a scheduled maintenance cadence and documented intervention procedures. |
-| **Firewall** | ✅ Implemented | Network firewall is active and properly configured with defined security rules to filter unauthorized traffic. |
-| **Antivirus Software** | ✅ Implemented | Endpoint antivirus protection is deployed across systems and regularly monitored by IT. |
-| **Physical Locks** | ✅ Implemented | Main offices, retail storefront, and product warehouse are secured with adequate physical locking mechanisms. |
-| **CCTV Surveillance** | ✅ Implemented | Closed-circuit television cameras are installed and actively monitoring physical facilities. |
-| **Fire Detection & Prevention** | ✅ Implemented | Physical locations are equipped with functioning fire alarms and automated sprinkler systems. |
+| Control | In Place? | Explanation |
+| :--- | :---: | :--- |
+| **Least Privilege** | No | Currently, all employees have access to customer data; privileges need to be limited to reduce the risk of a breach. |
+| **Disaster recovery plans** | No | There are no disaster recovery plans in place. These need to be implemented to ensure business continuity. |
+| **Password policies** | No | Employee password requirements are minimal, which could allow a threat actor to more easily access secure data/other assets via employee work equipment/the internal network. |
+| **Separation of duties** | No | Needs to be implemented to reduce the possibility of fraud/access to critical data, since the company CEO currently runs day-to-day operations and manages the payroll. |
+| **Firewall** | Yes | The existing firewall blocks traffic based on an appropriately defined set of security rules. |
+| **Intrusion detection system (IDS)** | No | The IT department needs an IDS in place to help identify possible intrusions by threat actors. |
+| **Backups** | No | The IT department needs to have backups of critical data, in the case of a breach, to ensure business continuity. |
+| **Antivirus software** | Yes | Antivirus software is installed and monitored regularly by the IT department. |
+| **Manual monitoring, maintenance, and intervention for legacy systems** | No | The list of assets notes the use of legacy systems. The risk assessment indicates that these systems are monitored and maintained, but there is not a regular schedule in place for this task and procedures/policies related to intervention are unclear, which could place these systems at risk of a breach. |
+| **Encryption** | No | Encryption is not currently used; implementing it would provide greater confidentiality of sensitive information. |
+| **Password management system** | No | There is no password management system currently in place; implementing this control would improve IT department/other employee productivity in the case of password issues. |
+| **Locks (offices, storefront, warehouse)** | Yes | The store’s physical location, which includes the company’s main offices, storefront, and warehouse of products, has sufficient locks. |
+| **Closed-circuit television (CCTV) surveillance** | Yes | CCTV is installed/functioning at the store’s physical location. |
+| **Fire detection/prevention (fire alarm, sprinkler system, etc.)** | Yes | Botium Toys’ physical location has a functioning fire detection and prevention system. |
 
 ---
 
-## 2. Regulatory Compliance Audit
+## 2. Compliance Checklist
+*Question evaluated: Does Botium Toys currently adhere to this compliance best practice?*
 
 ### Payment Card Industry Data Security Standard (PCI DSS)
-*Assesses protections around customer payment card processing, transmission, and storage.*
 
-| Requirement / Best Practice | Status | Gap Analysis |
-| :--- | :--- | :--- |
-| Restrict cardholder data access to authorized personnel | ❌ Non-Compliant | Over-privileged access allows all employees to view internal customer records. |
-| Process, transmit, and store card data in a secure environment | ❌ Non-Compliant | Cardholder data is unencrypted and accessible across the general internal network. |
-| Encrypt credit card transaction touchpoints and stored data | ❌ Non-Compliant | No encryption controls are currently deployed to protect financial data at rest or in transit. |
-| Enforce secure password management policies | ❌ Non-Compliant | Weak baseline password rules and absence of an enterprise password vault. |
+| Best Practice | Adheres? | Explanation |
+| :--- | :---: | :--- |
+| Only authorized users have access to customers’ credit card information. | No | Currently, all employees have access to the company’s internal data. |
+| Credit card information is accepted, processed, transmitted, and stored internally, in a secure environment. | No | Credit card information is not encrypted and all employees currently have access to internal data, including customers’ credit card information. |
+| Implement data encryption procedures to better secure credit card transaction touchpoints and data. | No | The company does not currently use encryption to better ensure the confidentiality of customers’ financial information. |
+| Adopt secure password management policies. | No | Password policies are nominal and no password management system is currently in place. |
 
 ### General Data Protection Regulation (GDPR)
-*Assesses data privacy, classification, and breach notification readiness for E.U. customer data.*
 
-| Requirement / Best Practice | Status | Gap Analysis |
-| :--- | :--- | :--- |
-| Maintain privacy and security of E.U. customer data | ❌ Non-Compliant | Lack of encryption exposes E.U. personal and financial records to unauthorized disclosure. |
-| Classify and inventory sensitive data assets | ❌ Non-Compliant | Hardware/software assets are inventoried, but data is not classified by sensitivity level. |
-| Maintain a 72-hour data breach notification plan | ✅ Compliant | Incident response procedures include a documented workflow to notify E.U. regulators/customers within 72 hours. |
-| Enforce documented privacy policies and procedures | ✅ Compliant | Internal privacy policies are established and enforced across IT and operational staff. |
+| Best Practice | Adheres? | Explanation |
+| :--- | :---: | :--- |
+| E.U. customers’ data is kept private/secured. | No | The company does not currently use encryption to better ensure the confidentiality of customers’ financial information. |
+| There is a plan in place to notify E.U. customers within 72 hours if their data is compromised/there is a breach. | Yes | There is a plan to notify E.U. customers within 72 hours of a data breach. |
+| Ensure data is properly classified and inventoried. | No | Current assets have been inventoried/listed, but not classified. |
+| Enforce privacy policies, procedures, and processes to properly document and maintain data. | Yes | Privacy policies, procedures, and processes have been developed and enforced among IT team members and other employees, as needed. |
 
-### System and Organization Controls (SOC Type 1 & Type 2)
-*Assesses internal controls over financial reporting, security, availability, and confidentiality.*
+### System and Organization Controls (SOC Type 1, SOC Type 2)
 
-| Requirement / Best Practice | Status | Gap Analysis |
-| :--- | :--- | :--- |
-| Establish formal user access control policies | ❌ Non-Compliant | Neither Least Privilege nor Separation of Duties is enforced across internal systems. |
-| Protect confidentiality of PII and SPII | ❌ Non-Compliant | Personally Identifiable Information (PII/SPII) lacks encryption safeguards. |
-| Restrict data availability strictly to authorized users | ❌ Non-Compliant | Data is accessible company-wide rather than scoped to job-specific roles. |
-| Maintain data integrity and validation controls | ✅ Compliant | Existing validation mechanisms ensure stored records remain accurate, complete, and consistent. |
+| Best Practice | Adheres? | Explanation |
+| :--- | :---: | :--- |
+| User access policies are established. | No | Controls of Least Privilege and separation of duties are not currently in place; all employees have access to internally stored data. |
+| Sensitive data (PII/SPII) is confidential/private. | No | Encryption is not currently used to better ensure the confidentiality of PII/SPII. |
+| Data integrity ensures the data is consistent, complete, accurate, and has been validated. | Yes | Data integrity is in place. |
+| Data is available to individuals authorized to access it. | No | While data is available to all employees, authorization needs to be limited to only the individuals who need access to it to do their jobs. |
 
 ---
 
-## 3. Prioritized Remediation Recommendations
-To reduce organizational risk and achieve baseline compliance across PCI DSS, GDPR, and SOC frameworks, leadership should execute the following phased remediation roadmap:
-
-1. **Immediate (0–30 Days) — Access & Credential Hardening:**
-   * Implement **Role-Based Access Control (RBAC)** and **Least Privilege** to immediately revoke broad employee access to payment card and PII/SPII repositories.
-   * Enforce **Separation of Duties** across financial and payroll workflows.
-   * Deploy an enterprise **Password Management System** alongside strong password complexity and MFA policies.
-2. **Short-Term (30–60 Days) — Data Protection & Continuity:**
-   * Implement **end-to-end encryption** (TLS in transit, AES-256 at rest) for all customer financial data and PII/SPII.
-   * Establish automated, encrypted **data backups** and draft a tested **Disaster Recovery (DR) plan**.
-   * Complete a formal **data classification** exercise to tag sensitive assets across the existing inventory.
-3. **Medium-Term (60–90 Days) — Detection & Legacy Governance:**
-   * Deploy a network **Intrusion Detection System (IDS)** to alert IT on anomalous traffic and intrusion attempts.
-   * Formalize a recurring **patch/maintenance schedule and SOP** for legacy systems until they can be decommissioned.
+## 3. Stakeholder Recommendations
+* **Controls to Implement:** Multiple controls need to be implemented to improve Botium Toys’ security posture and better ensure the confidentiality of sensitive information, including Least Privilege, disaster recovery plans, password policies, separation of duties, an IDS, ongoing legacy system management, encryption, and a password management system.
+* **Compliance & Asset Classification:** To address gaps in compliance, Botium Toys needs to implement controls such as Least Privilege, separation of duties, and encryption. The company also needs to properly classify assets to identify additional controls that may need to be implemented to improve their security posture and better protect sensitive information.
