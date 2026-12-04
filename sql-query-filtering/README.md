@@ -164,13 +164,3 @@ This query selects all columns (`*`) from the `employees` table and uses `WHERE 
 ## Summary
 
 These tasks were executed to investigate potential security issues and help secure a large organization. Using SQL filters with `AND`, `OR`, `NOT`, and `LIKE` narrows down records—such as when the system was accessed and which employees are affected—so a security analyst can identify potential security risks efficiently.
-
-```
-
-<ElicitationsGroup message="Once you paste this into GitHub, what would you like to do next?">
-  <Elicitation label="Give me my complete GitHub profile README" query="Give me a complete, honest GitHub profile README.md that introduces my CompTIA Security+, 10+ years of customer service and compliance background, and includes links for all 3 of my portfolio projects."/>
-  <Elicitation label="Show me how to add my portfolio to my resume" query="Show me how to add my GitHub portfolio link and 3 projects onto my resume for IT Support and Entry-Level Security roles."/>
-  <Elicitation label="Convert my Linux File Permissions doc next" query="Convert my Portfolio Activity: File permissions in Linux Google Doc into a faithful GitHub README with screenshot spaces."/>
-</ElicitationsGroup>
-
-```
