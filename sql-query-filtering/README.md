@@ -23,3 +23,12 @@ SELECT * FROM log_in_attempts WHERE login_time > '18:00' AND success = 0;
 SELECT * FROM log_in_attempts WHERE login_date = '2022-05-09' OR login_date = '2022-05-08';
 ```
 <img width="843" height="560" alt="image" src="https://github.com/user-attachments/assets/ddb96ced-577c-4ed1-8343-a93ee2bfcab4" />
+
+---
+
+## Retrieve Login Attempts Outside of Mexico
+
+```sql
+SELECT * FROM log_in_attempts WHERE NOT country LIKE 'MEX%';
+```
+<img width="843" height="682" alt="image" src="https://github.com/user-attachments/assets/73b5e18f-9a0a-4144-bfbd-b16cc77505dd" />
