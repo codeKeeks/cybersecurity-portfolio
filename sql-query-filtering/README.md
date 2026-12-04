@@ -12,7 +12,7 @@ SQL is used to search through databases using logical and pattern-matching opera
 ```sql
 SELECT * FROM log_in_attempts WHERE login_time > '18:00' AND success = 0;
 ```
-<img width="841" height="474" alt="After-hours failed login attempts query and results" src="https://github.com/user-attachments/assets/ac366463-bc7e-4b68-8fe9-225e4bb806b7" />
+<img width="841" height="474" alt="image" src="https://github.com/user-attachments/assets/ac366463-bc7e-4b68-8fe9-225e4bb806b7" />
 
 
 This query selects all columns (`*`) from the `log_in_attempts` table where `login_time` is after `'18:00'` and the attempts were unsuccessful. The greater-than symbol (`>`) indicates times after 18:00, and the `AND` operator includes records where `success = 0`, indicating `FALSE` (failure) in this scenario.
