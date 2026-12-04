@@ -7,7 +7,6 @@
 SQL is used to search through databases using logical and pattern-matching operators to retrieve specific records efficiently. In this activity, I used the `AND`, `OR`, and `NOT` operators—alongside `LIKE` wildcard filtering—to isolate specific security-relevant records from the `log_in_attempts` and `employees` tables. Each query below is broken down to explain the conditions applied and the results retrieved.
 
 ---
-
 ## Retrieve After-Hours Failed Login Attempts 
 
 ```sql
@@ -19,7 +18,6 @@ SELECT * FROM log_in_attempts WHERE login_time > '18:00' AND success = 0;
 This query selects all columns (`*`) from the `log_in_attempts` table where `login_time` is after `'18:00'` and the attempts were unsuccessful. The greater-than symbol (`>`) indicates times after 18:00, and the `AND` operator includes records where `success = 0`, indicating `FALSE` (failure) in this scenario.
 
 ---
-
 ## Retrieve Login Attempts on Specific Dates 
 
 ```sql
@@ -31,7 +29,6 @@ SELECT * FROM log_in_attempts WHERE login_date = '2022-05-09' OR login_date = '2
 This query selects all columns (`*`) from the `log_in_attempts` table where `login_date` matches May 8, 2022 (`'2022-05-08'`) or May 9, 2022 (`'2022-05-09'`), using `OR` so no dates before or after those days are included.
 
 ---
-
 ## Retrieve Login Attempts Outside of Mexico 
 
 ```sql
@@ -43,7 +40,6 @@ SELECT * FROM log_in_attempts WHERE NOT country LIKE 'MEX%';
 This query selects all columns (`*`) from the `log_in_attempts` table and uses `WHERE NOT` with `LIKE` `'MEX%'` to exclude records starting with `'MEX'` (such as `'MEX'` or `'Mexico'`). The `%` wildcard matches any characters after `'MEX'`, returning login attempts outside of Mexico.
 
 ---
-
 ## Retrieve Employees in Marketing
 
 ```sql
@@ -55,7 +51,6 @@ SELECT * FROM employees WHERE department = 'Marketing' AND office LIKE 'East%';
 This query selects all columns (`*`) from the `employees` table where `department = 'Marketing'` and `office LIKE 'East%'`. Using `AND` requires both conditions, while `LIKE 'East%'` matches all offices in the East building regardless of office number.
 
 ---
-
 ## Retrieve Employees in Finance or Sales
 
 ```sql
