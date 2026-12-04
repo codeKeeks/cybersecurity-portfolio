@@ -14,6 +14,7 @@ SQL is used to search through databases using logical and pattern-matching opera
 SELECT * FROM log_in_attempts WHERE login_time > '18:00' AND success = 0;
 ```
 <img width="841" height="474" alt="image" src="https://github.com/user-attachments/assets/ac366463-bc7e-4b68-8fe9-225e4bb806b7" />
+
 This query selects all columns (*) from the log_in_attempts table where login_time is after '18:00' and the attempts were unsuccessful. The greater-than symbol (>) indicates times after 18:00, and the AND operator includes records where success = 0, indicating FALSE (failure) in this scenario.
 ---
 
@@ -23,7 +24,9 @@ This query selects all columns (*) from the log_in_attempts table where login_ti
 SELECT * FROM log_in_attempts WHERE login_date = '2022-05-09' OR login_date = '2022-05-08';
 ```
 <img width="843" height="560" alt="image" src="https://github.com/user-attachments/assets/ddb96ced-577c-4ed1-8343-a93ee2bfcab4" />
+
 This query selects all columns (*) from the log_in_attempts table where login_date matches May 8, 2022 ('2022-05-08') or May 9, 2022 ('2022-05-09'), using OR so no dates before or after those days are included.
+
 ---
 
 ## Retrieve Login Attempts Outside of Mexico 
@@ -32,7 +35,9 @@ This query selects all columns (*) from the log_in_attempts table where login_da
 SELECT * FROM log_in_attempts WHERE NOT country LIKE 'MEX%';
 ```
 <img width="843" height="682" alt="image" src="https://github.com/user-attachments/assets/73b5e18f-9a0a-4144-bfbd-b16cc77505dd" />
+
 This query selects all columns (*) from the log_in_attempts table and uses WHERE NOT with LIKE 'MEX%' to exclude records starting with 'MEX' (such as 'MEX' or 'Mexico'). The % wildcard matches any characters after 'MEX', returning login attempts outside of Mexico.
+
 ---
 
 ## Retrieve Employees in Marketing
@@ -41,7 +46,9 @@ This query selects all columns (*) from the log_in_attempts table and uses WHERE
 SELECT * FROM employees WHERE department = 'Marketing' AND office LIKE 'East%';
 ```
 <img width="841" height="313" alt="image" src="https://github.com/user-attachments/assets/47a2eaa1-3fe4-42cc-92b6-6c89ef198a69" />
+
 This query selects all columns (*) from the employees table where department = 'Marketing' and office LIKE 'East%'. Using AND requires both conditions, while LIKE 'East%' matches all offices in the East building regardless of office number.
+
 ---
 
 ## Retrieve Employees in Finance or Sales
@@ -50,7 +57,9 @@ This query selects all columns (*) from the employees table where department = '
 SELECT * FROM employees WHERE department = 'Finance' OR department = 'Sales';
 ```
 <img width="841" height="736" alt="image" src="https://github.com/user-attachments/assets/941170a2-d8b9-44ed-aa55-49c71c6cd7a2" />
+
 This query selects all columns (*) from the employees table using OR to retrieve employees in either the 'Finance' department or the 'Sales' department.
+
 ---
 ## Retrieve All Employees Not in IT
 
