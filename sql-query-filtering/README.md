@@ -68,7 +68,10 @@ This query selects all columns (*) from the employees table using OR to retrieve
 SELECT * FROM employees WHERE NOT department = 'Information Technology';
 ```
 <img width="841" height="613" alt="image" src="https://github.com/user-attachments/assets/490791fa-4f76-4bf4-b841-57dbeea712fe" />
+
 This query selects all columns (*) from the employees table and uses WHERE NOT department = 'Information Technology' to exclude the IT department, identifying employees outside IT who need an update without listing every other department.
+
+---
 
 ## Summary 
 
