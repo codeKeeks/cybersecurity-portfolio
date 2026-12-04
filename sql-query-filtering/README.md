@@ -69,27 +69,3 @@ SELECT * FROM employees WHERE NOT department = 'Information Technology';
 ## Summary 
 
 These tasks were executed to investigate potential security issues and help secure a large organization. Using SQL filters with AND, OR, NOT, and LIKE narrows down records—such as when the system was accessed and which employees are affected—so a security analyst can identify potential security risks efficiently.
-
-Here is the complete, self-contained Markdown code block for your **Apply Filters to SQL Queries** project, written to stay faithful to your Google Doc with clear blank spaces (`[PASTE SCREENSHOT HERE]`) where each screenshot goes.
-
-```markdown
-# Apply Filters to SQL Queries
-
-> **Note:** Completed as a cybersecurity coursework portfolio activity focused on using SQL filtering operators (`AND`, `OR`, `NOT`, `LIKE`) to investigate login logs and employee records.
-
-## Project Description
-
-SQL is used to search through databases using logical and pattern-matching operators to retrieve specific records efficiently. In this activity, I used the `AND`, `OR`, and `NOT` operators—alongside `LIKE` wildcard filtering—to isolate specific security-relevant records from the `log_in_attempts` and `employees` tables. Each query below is broken down to explain the conditions applied and the results retrieved.
-
----
-
-## Retrieve After-Hours Failed Login Attempts
-
-```sql
-SELECT * FROM log_in_attempts WHERE login_time > '18:00' AND success = 0;
-
-```
-
-## Summary
-
-These tasks were executed to investigate potential security issues and help secure a large organization. Using SQL filters with `AND`, `OR`, `NOT`, and `LIKE` narrows down records—such as when the system was accessed and which employees are affected—so a security analyst can identify potential security risks efficiently.
