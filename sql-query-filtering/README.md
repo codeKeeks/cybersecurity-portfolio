@@ -8,7 +8,7 @@ SQL is used to search through databases using logical and pattern-matching opera
 
 ---
 
-## Retrieve After-Hours Failed Login Attempts
+## Retrieve After-Hours Failed Login Attempts ##
 
 ```sql
 SELECT * FROM log_in_attempts WHERE login_time > '18:00' AND success = 0;
@@ -18,7 +18,7 @@ SELECT * FROM log_in_attempts WHERE login_time > '18:00' AND success = 0;
 This query selects all columns (*) from the log_in_attempts table where login_time is after '18:00' and the attempts were unsuccessful. The greater-than symbol (>) indicates times after 18:00, and the AND operator includes records where success = 0, indicating FALSE (failure) in this scenario.
 ---
 
-## Retrieve Login Attempts on Specific Dates
+## Retrieve Login Attempts on Specific Dates ##
 
 ```sql
 SELECT * FROM log_in_attempts WHERE login_date = '2022-05-09' OR login_date = '2022-05-08';
@@ -28,7 +28,7 @@ SELECT * FROM log_in_attempts WHERE login_date = '2022-05-09' OR login_date = '2
 This query selects all columns (*) from the log_in_attempts table where login_date matches May 8, 2022 ('2022-05-08') or May 9, 2022 ('2022-05-09'), using OR so no dates before or after those days are included.
 ---
 
-## Retrieve Login Attempts Outside of Mexico
+## Retrieve Login Attempts Outside of Mexico ##
 
 ```sql
 SELECT * FROM log_in_attempts WHERE NOT country LIKE 'MEX%';
