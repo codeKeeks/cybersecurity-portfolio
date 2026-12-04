@@ -14,3 +14,8 @@ SQL is used to search through databases using logical and pattern-matching opera
 SELECT * FROM log_in_attempts WHERE login_time > '18:00' AND success = 0;
 ```
 <img width="841" height="474" alt="image" src="https://github.com/user-attachments/assets/ac366463-bc7e-4b68-8fe9-225e4bb806b7" />
+
+```sql
+SELECT * FROM log_in_attempts WHERE login_date = '2022-05-09' OR login_date = '2022-05-08';
+```
+<img width="843" height="560" alt="image" src="https://github.com/user-attachments/assets/ddb96ced-577c-4ed1-8343-a93ee2bfcab4" />
