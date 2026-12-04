@@ -26,7 +26,7 @@ SELECT * FROM log_in_attempts WHERE login_date = '2022-05-09' OR login_date = '2
 ```
 <img width="843" height="560" alt="image" src="https://github.com/user-attachments/assets/ddb96ced-577c-4ed1-8343-a93ee2bfcab4" />
 
-This query selects all columns (*) from the log_in_attempts table where login_date matches May 8, 2022 ('2022-05-08') or May 9, 2022 ('2022-05-09'), using OR so no dates before or after those days are included.
+This query selects all columns (`*`) from the `log_in_attempts` table where `login_date` matches May 8, 2022 (`'2022-05-08'`) or May 9, 2022 (`'2022-05-09'`), using `OR` so no dates before or after those days are included.
 
 ---
 
@@ -37,7 +37,7 @@ SELECT * FROM log_in_attempts WHERE NOT country LIKE 'MEX%';
 ```
 <img width="843" height="682" alt="image" src="https://github.com/user-attachments/assets/73b5e18f-9a0a-4144-bfbd-b16cc77505dd" />
 
-This query selects all columns (*) from the log_in_attempts table and uses WHERE NOT with LIKE 'MEX%' to exclude records starting with 'MEX' (such as 'MEX' or 'Mexico'). The % wildcard matches any characters after 'MEX', returning login attempts outside of Mexico.
+This query selects all columns (`*`) from the `log_in_attempts` table and uses `WHERE NOT` with `LIKE` `'MEX%'` to exclude records starting with `'MEX'` (such as `'MEX'` or `'Mexico'`). The `%` wildcard matches any characters after `'MEX'`, returning login attempts outside of Mexico.
 
 ---
 
@@ -48,7 +48,7 @@ SELECT * FROM employees WHERE department = 'Marketing' AND office LIKE 'East%';
 ```
 <img width="841" height="313" alt="image" src="https://github.com/user-attachments/assets/47a2eaa1-3fe4-42cc-92b6-6c89ef198a69" />
 
-This query selects all columns (*) from the employees table where department = 'Marketing' and office LIKE 'East%'. Using AND requires both conditions, while LIKE 'East%' matches all offices in the East building regardless of office number.
+This query selects all columns (`*`) from the `employees` table where `department = 'Marketing'` and `office LIKE 'East%'`. Using `AND` requires both conditions, while `LIKE 'East%'` matches all offices in the East building regardless of office number.
 
 ---
 
@@ -59,7 +59,7 @@ SELECT * FROM employees WHERE department = 'Finance' OR department = 'Sales';
 ```
 <img width="841" height="736" alt="image" src="https://github.com/user-attachments/assets/941170a2-d8b9-44ed-aa55-49c71c6cd7a2" />
 
-This query selects all columns (*) from the employees table using OR to retrieve employees in either the 'Finance' department or the 'Sales' department.
+This query selects all columns (`*`) from the `employees` table using `OR` to retrieve employees in either the `'Finance'` department or the `'Sales'` department.
 
 ---
 ## Retrieve All Employees Not in IT
@@ -69,7 +69,7 @@ SELECT * FROM employees WHERE NOT department = 'Information Technology';
 ```
 <img width="841" height="613" alt="image" src="https://github.com/user-attachments/assets/490791fa-4f76-4bf4-b841-57dbeea712fe" />
 
-This query selects all columns (*) from the employees table and uses WHERE NOT department = 'Information Technology' to exclude the IT department, identifying employees outside IT who need an update without listing every other department.
+This query selects all columns (`*`) from the `employees` table and uses `WHERE NOT department = 'Information Technology'` to exclude the IT department, identifying employees outside IT who need an update without listing every other department.
 
 ---
 
