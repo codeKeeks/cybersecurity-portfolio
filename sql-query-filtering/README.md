@@ -11,6 +11,6 @@ SQL is used to search through databases using logical and pattern-matching opera
 ## Retrieve After-Hours Failed Login Attempts
 
 ```sql
-SELECT * FROM log_in_attempts WHERE login_time > '18:00' AND success = 0;# Apply Filters to SQL Queries
+SELECT * FROM log_in_attempts WHERE login_time > '18:00' AND success = 0;
 ```
 <img width="841" height="474" alt="image" src="https://github.com/user-attachments/assets/ac366463-bc7e-4b68-8fe9-225e4bb806b7" />
